@@ -1,0 +1,18 @@
+{
+  "name": "Korrect Fitness",
+  "category": "Gym",
+  "address": "4401 Freidrich Ln unit 301, Austin, TX 78744",
+  "rating": 4.9,
+  "reviewsCount": 354,
+  "contactFound": true,
+  "_contact": {
+    "emails": [
+      "hello@korrectfitness.com",
+      "ty@korrectfitness.com",
+      "hello@onnitgym.com"
+    ],
+    "phones": [
+      "5125935437"
+    ]
+  }
+}
