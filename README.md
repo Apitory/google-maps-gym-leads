@@ -164,7 +164,7 @@ Gyms open, merge and move constantly. Run this Actor on a monthly schedule per g
 
 ## Support
 
-Questions, gym-pack requests, or a field that came back empty? Contact: **apitoryhq@gmail.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
+Questions, gym-pack requests, or a field that came back empty? Contact: **support@apitory.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
 
 ---
 
